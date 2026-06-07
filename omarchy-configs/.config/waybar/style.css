@@ -1,0 +1,182 @@
+@import "../omarchy/current/theme/waybar.css";
+
+* {
+  background-color: @background;
+  color: @foreground;
+
+  border: none;
+  border-radius: 0;
+  min-height: 0;
+  font-family: 'CaskaydiaMono Nerd Font';
+  font-size: 12px;
+}
+
+.modules-left {
+  margin-left: 8px;
+}
+
+.modules-right {
+  margin-right: 8px;
+}
+
+/* * Style for all modules to be in a "box"
+#clock,
+#temperature,
+#memory,
+#cpu,
+#battery,
+#pulseaudio,
+#network,
+#bluetooth {
+*/
+
+#workspaces button {
+  all: initial;
+  padding: 0 6px;
+  margin: 0 1.5px;
+  min-width: 9px;
+}
+
+#workspaces button.empty {
+  opacity: 0.5;
+}
+
+#language {
+  min-width: 12px;
+  margin: 0 7.5px;
+}
+
+#custom-weather,
+#cpu,
+#memory,
+#temperature,
+#battery,
+#pulseaudio,
+#custom-omarchy,
+#custom-screenrecording-indicator,
+#custom-update {
+  min-width: 12px;
+  margin: 0 7.5px;
+}
+
+#tray {
+  margin-right: 16px;
+}
+
+#bluetooth {
+  margin-right: 17px;
+}
+
+#network {
+  margin-right: 13px;
+}
+
+#custom-expand-icon {
+  margin-right: 18px;
+}
+
+tooltip {
+  padding: 2px;
+}
+
+#custom-update {
+  font-size: 10px;
+}
+
+#clock {
+  margin-left: 8.75px;
+}
+
+.hidden {
+  opacity: 0;
+}
+
+#custom-screenrecording-indicator,
+#custom-idle-indicator,
+#custom-notification-silencing-indicator {
+  min-width: 12px;
+  margin-left: 5px;
+  margin-right: 0;
+  font-size: 10px;
+  padding-bottom: 1px;
+}
+
+#custom-screenrecording-indicator.active {
+  color: #a55555;
+}
+
+#custom-idle-indicator.active,
+#custom-notification-silencing-indicator.active {
+  color: #a55555;
+}
+
+#custom-voxtype {
+  min-width: 12px;
+  margin: 0 0 0 7.5px;
+}
+
+#custom-voxtype.recording {
+  color: #a55555;
+}
+
+#custom-netbird {
+    /* PATH TO YOUR IMAGE */
+    background-image: url("/home/lazypad/.config/waybar/icons/netbird.svg");
+    
+    /* sizing and positioning */
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    
+    /* Force the module to have size so the image is visible */
+ min-width: 6px;  
+    min-height: 6px;
+    padding: 0 4px;
+    margin: 0 4px;
+}
+
+/* CONNECTED: Full Color, Full Opacity */
+#custom-netbird.connected {
+    opacity: 1;
+}
+
+/* DISCONNECTED: Grayscale and faded */
+#custom-netbird.disconnected {
+    opacity: 0.2;
+}
+
+#custom-wireguard {
+    /* Replace with your actual path */
+    background-image: url("/home/lazypad/.config/waybar/icons/wireguard.svg");
+    
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-width: 24px;
+    min-height: 24px;
+    margin: 0 5px;
+    transition: opacity 0.3s;
+}
+
+#custom-wireguard.connected {
+    opacity: 1;
+}
+
+#custom-wireguard.disconnected {
+    opacity: 0.2; /* Faded when off */
+}
+
+/* Styling for the Custom Webcam Module */
+#custom-webcam {
+    padding: 0 10px; /* Adjust padding to separate from other icons */
+}
+
+/* Color for the Active State (ON) */
+#custom-webcam.webcam-on {
+    color: #4CAF50; /* Bright Green */
+}
+
+/* Color for the Inactive State (OFF) */
+#custom-webcam.webcam-off {
+    color: #F44336; /* Bright Red */
+}
