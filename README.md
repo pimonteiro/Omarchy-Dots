@@ -51,3 +51,24 @@ git add .
 git commit -m "Update configurations"
 git push
 ```
+
+## 🔄 Omarchy Updates & Refreshes
+
+### How it works
+- **`omarchy update`**: Updates system source files. Usually doesn't touch your `~/.config` symlinks.
+- **`omarchy refresh <app>`**: Resets a specific config to defaults. This **breaks the symlink** by moving it to a backup and creating a fresh physical folder.
+
+### Handling a Refresh
+If a symlink is broken by an Omarchy refresh, you have two options:
+
+#### Option A: Adopt New Defaults
+If you want to keep the new Omarchy changes in your repository:
+1. Delete the old folder in your repo: `rm -rf ~/Omarchy-Dots/omarchy-configs/.config/<app>`
+2. Move the new folder into the repo: `mv ~/.config/<app> ~/Omarchy-Dots/omarchy-configs/.config/`
+3. Re-link: `cd ~/Omarchy-Dots && stow -v -t ~ omarchy-configs`
+4. Use `git diff` to see what changed!
+
+#### Option B: Revert to Your Saved Dots
+If you want to discard the Omarchy refresh and go back to your backup:
+1. Delete the fresh folder created by Omarchy: `rm -rf ~/.config/<app>`
+2. Re-link your saved version: `cd ~/Omarchy-Dots && stow -v -t ~ omarchy-configs` 
