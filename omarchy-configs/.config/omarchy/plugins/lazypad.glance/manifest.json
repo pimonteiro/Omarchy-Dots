@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "lazypad.glance",
+  "name": "Homelab Glance",
+  "version": "1.0.0",
+  "author": "lazypad",
+  "description": "Homelab Glance dashboard with live service health checks and quick access",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Homelab Glance",
+    "description": "Access homelab services, check uptime and status, and customize shown websites.",
+    "category": "Network",
+    "allowMultiple": false,
+    "defaultSection": "left",
+    "defaults": {
+      "refreshIntervalSec": 300
+    },
+    "schema": [
+      {
+        "key": "refreshIntervalSec",
+        "type": "integer",
+        "label": "Health check refresh interval (seconds)",
+        "min": 10,
+        "max": 1800,
+        "step": 30,
+        "defaultValue": 300
+      }
+    ]
+  }
+}

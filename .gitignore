@@ -1,0 +1,13 @@
+# Backup and temporary files
+*.bak
+*.bak.*
+*.backup
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Exclude third-party cloned plugins (they have nested .git repos managed by `omarchy plugin`)
+omarchy-configs/.config/omarchy/plugins/*/
+# Always track custom lazypad plugins:
+!omarchy-configs/.config/omarchy/plugins/lazypad.*/

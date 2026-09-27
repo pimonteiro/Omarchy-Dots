@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "lazypad.hetzner-backup",
+  "name": "Hetzner Backup",
+  "version": "1.0.0",
+  "author": "lazypad",
+  "description": "Encrypted Hetzner Storage Box backup status, trigger, and log monitor",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Hetzner Backup",
+    "description": "Monitor and control encrypted Hetzner Storage Box laptop backups.",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {
+      "refreshIntervalSec": 10
+    },
+    "schema": [
+      {
+        "key": "refreshIntervalSec",
+        "type": "integer",
+        "label": "Status refresh interval (seconds)",
+        "min": 3,
+        "max": 60,
+        "step": 1,
+        "defaultValue": 10
+      }
+    ]
+  }
+}

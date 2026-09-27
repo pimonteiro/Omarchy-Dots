@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "lazypad.webcam",
+  "name": "Webcam",
+  "version": "1.0.0",
+  "author": "lazypad",
+  "description": "IPU6 Webcam toggle and indicator",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Webcam",
+    "description": "IPU6 Webcam toggle and status",
+    "category": "Media",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

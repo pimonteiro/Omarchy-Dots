@@ -1,0 +1,352 @@
+[
+  {
+    "category": "Personal Services",
+    "sites": [
+      {
+        "id": "immich",
+        "title": "Immich",
+        "url": "https://immich.pimonlab.xyz",
+        "icon": "\udb80\udd1f",
+        "enabled": true
+      },
+      {
+        "id": "actual-budget",
+        "title": "Actual Budget",
+        "url": "https://actual-budget.pimonlab.xyz",
+        "icon": "\udb82\udc18",
+        "enabled": true
+      },
+      {
+        "id": "immich-tools",
+        "title": "Immich Tools",
+        "url": "https://immich-tools.pimonlab.xyz/",
+        "icon": "\udb81\udd9f",
+        "enabled": true
+      },
+      {
+        "id": "paperless-ngx",
+        "title": "Paperless-NGX",
+        "url": "https://paperless.pimonlab.xyz",
+        "icon": "\udb80\ude19",
+        "enabled": true
+      },
+      {
+        "id": "warracker",
+        "title": "Warracker",
+        "url": "https://warracker.pimonlab.xyz",
+        "icon": "\udb80\udd32",
+        "enabled": true
+      },
+      {
+        "id": "bytestash",
+        "title": "ByteStash",
+        "url": "https://bytestash.pimonlab.xyz",
+        "icon": "\udb80\uddbc",
+        "enabled": true
+      },
+      {
+        "id": "jellyfin",
+        "title": "Jellyfin",
+        "url": "https://jellyfin.pimonlab.xyz",
+        "icon": "\udb81\udd7c",
+        "enabled": true
+      },
+      {
+        "id": "seerr",
+        "title": "Seerr",
+        "url": "https://seer.pimonlab.xyz",
+        "icon": "\udb83\udfce",
+        "enabled": true
+      },
+      {
+        "id": "hoarder",
+        "title": "Hoarder",
+        "url": "https://hoarder.pimonlab.xyz",
+        "icon": "\udb80\udeca",
+        "enabled": true
+      },
+      {
+        "id": "planka",
+        "title": "Planka",
+        "url": "https://planka.pimonlab.xyz",
+        "icon": "\udb82\ude0a",
+        "enabled": true
+      }
+    ]
+  },
+  {
+    "category": "Kubernetes",
+    "sites": [
+      {
+        "id": "argocd",
+        "title": "ArgoCD",
+        "url": "https://argocd.pimonlab.xyz",
+        "icon": "\udb84\udcfe",
+        "enabled": true
+      },
+      {
+        "id": "rancher",
+        "title": "Rancher",
+        "url": "https://rancher.pimonlab.xyz",
+        "icon": "\udb84\udcfe",
+        "enabled": true
+      }
+    ]
+  },
+  {
+    "category": "Other Services",
+    "sites": [
+      {
+        "id": "pangolin",
+        "title": "Pangolin",
+        "url": "https://pangolin.pimonlab.xyz",
+        "icon": "\udb81\udd82",
+        "enabled": true
+      },
+      {
+        "id": "authentik",
+        "title": "Authentik",
+        "url": "https://authentik.pimonlab.xyz",
+        "icon": "\udb80\udf3e",
+        "enabled": true
+      },
+      {
+        "id": "excalidraw",
+        "title": "Excalidraw",
+        "url": "https://excalidraw.pimonlab.xyz",
+        "icon": "\udb83\udf49",
+        "enabled": true
+      },
+      {
+        "id": "contentshare",
+        "title": "Contentshare",
+        "url": "https://contentshare.pimonlab.xyz",
+        "icon": "\udb82\udc8f",
+        "enabled": true
+      },
+      {
+        "id": "it-tools",
+        "title": "IT-Tools",
+        "url": "https://it-tools.pimonlab.xyz",
+        "icon": "\udb80\udefd",
+        "enabled": true
+      },
+      {
+        "id": "webhook-tester",
+        "title": "Webhook Tester",
+        "url": "https://webhooker.pimonlab.xyz/",
+        "icon": "\udb81\udd9f",
+        "enabled": true
+      }
+    ]
+  },
+  {
+    "category": "Starr",
+    "sites": [
+      {
+        "id": "sonarr",
+        "title": "Sonarr",
+        "url": "https://sonarr.pimonlab.xyz",
+        "icon": "\udb81\udc4b",
+        "enabled": true
+      },
+      {
+        "id": "radarr",
+        "title": "Radarr",
+        "url": "https://radarr.pimonlab.xyz",
+        "icon": "\udb81\udc4b",
+        "enabled": true
+      },
+      {
+        "id": "prowlarr",
+        "title": "Prowlarr",
+        "url": "https://prowlarr.pimonlab.xyz",
+        "icon": "\udb81\udc4b",
+        "enabled": true
+      },
+      {
+        "id": "bazarr",
+        "title": "Bazarr",
+        "url": "https://bazarr.pimonlab.xyz",
+        "icon": "\udb81\udc4b",
+        "enabled": true
+      },
+      {
+        "id": "profilarr",
+        "title": "Profilarr",
+        "url": "https://profilarr.pimonlab.xyz",
+        "icon": "\udb81\udc4b",
+        "enabled": true
+      },
+      {
+        "id": "qbittorrent",
+        "title": "Qbittorrent",
+        "url": "https://qbit.pimonlab.xyz",
+        "icon": "\udb80\uddda",
+        "enabled": true
+      },
+      {
+        "id": "jellystat",
+        "title": "JellyStat",
+        "url": "https://jellystat.pimonlab.xyz",
+        "icon": "\udb80\udd1f",
+        "enabled": true
+      }
+    ]
+  },
+  {
+    "category": "AudioBook & E-Book",
+    "sites": [
+      {
+        "id": "qbittorrent-2",
+        "title": "Qbittorrent-2",
+        "url": "https://qbit-2.pimonlab.xyz",
+        "icon": "\udb80\uddda",
+        "enabled": true
+      },
+      {
+        "id": "mousehole",
+        "title": "Mousehole",
+        "url": "http://192.168.7.40:5010",
+        "icon": "\udb80\uddda",
+        "enabled": true
+      }
+    ]
+  },
+  {
+    "category": "Infrastructure",
+    "sites": [
+      {
+        "id": "router-pve",
+        "title": "Router PVE",
+        "url": "https://router-pve.pimonlab.xyz",
+        "icon": "\udb81\udc8b",
+        "enabled": true
+      },
+      {
+        "id": "odin",
+        "title": "Odin",
+        "url": "https://odin.pimonlab.xyz",
+        "icon": "\udb81\udc8b",
+        "enabled": true
+      },
+      {
+        "id": "thor",
+        "title": "Thor",
+        "url": "https://thor.pimonlab.xyz",
+        "icon": "\udb81\udc8b",
+        "enabled": true
+      },
+      {
+        "id": "proxmox-backup-server",
+        "title": "Proxmox Backup Server",
+        "url": "https://pbs.pimonlab.xyz",
+        "icon": "\udb81\udc8b",
+        "enabled": true
+      },
+      {
+        "id": "portainer-intenral",
+        "title": "Portainer Intenral",
+        "url": "https://portainer.internal.pimonlab.xyz",
+        "icon": "\udb82\udc68",
+        "enabled": true
+      },
+      {
+        "id": "portainer-external",
+        "title": "Portainer External",
+        "url": "https://portainer.external.pimonlab.xyz",
+        "icon": "\udb82\udc68",
+        "enabled": true
+      },
+      {
+        "id": "truenas",
+        "title": "TrueNas",
+        "url": "https://truenas.pimonlab.xyz",
+        "icon": "\udb80\udeca",
+        "enabled": true
+      },
+      {
+        "id": "traefik",
+        "title": "Traefik",
+        "url": "https://traefik.internal.pimonlab.xyz",
+        "icon": "\udb81\udc8b",
+        "enabled": true
+      },
+      {
+        "id": "uptimekuma",
+        "title": "UptimeKuma",
+        "url": "https://uptime.pimonlab.xyz",
+        "icon": "\udb81\udcc5",
+        "enabled": true
+      },
+      {
+        "id": "opnsense",
+        "title": "OPNsense",
+        "url": "https://opnsense.pimonlab.xyz",
+        "icon": "\udb81\udc84",
+        "enabled": true
+      },
+      {
+        "id": "managed-switch",
+        "title": "Managed Switch",
+        "url": "http://172.16.16.2",
+        "icon": "\udb81\udc84",
+        "enabled": true
+      },
+      {
+        "id": "ups",
+        "title": "UPS",
+        "url": "https://nut-server.pimonlab.xyz/cgi-bin/nut/upsstats.cgi",
+        "icon": "\udb81\udd9f",
+        "enabled": true
+      },
+      {
+        "id": "speedtest",
+        "title": "Speedtest",
+        "url": "https://speedtracker.pimonlab.xyz",
+        "icon": "\udb81\udcc5",
+        "enabled": true
+      },
+      {
+        "id": "scanopy",
+        "title": "Scanopy",
+        "url": "https://scanopy.pimonlab.xyz",
+        "icon": "\udb80\udd1f",
+        "enabled": true
+      }
+    ]
+  },
+  {
+    "category": "Monitoring",
+    "sites": [
+      {
+        "id": "pulse",
+        "title": "Pulse",
+        "url": "http://192.168.6.16:7655",
+        "icon": "\udb81\udcc5",
+        "enabled": true
+      },
+      {
+        "id": "grafana",
+        "title": "Grafana",
+        "url": "https://grafana.pimonlab.xyz",
+        "icon": "\udb81\udcc5",
+        "enabled": true
+      },
+      {
+        "id": "victoriametrics",
+        "title": "VictoriaMetrics",
+        "url": "https://prometheus.pimonlab.xyz",
+        "icon": "\udb81\udcc5",
+        "enabled": true
+      },
+      {
+        "id": "influxdb",
+        "title": "InfluxDB",
+        "url": "https://influxdb.pimonlab.xyz",
+        "icon": "\udb81\udcc5",
+        "enabled": true
+      }
+    ]
+  }
+]

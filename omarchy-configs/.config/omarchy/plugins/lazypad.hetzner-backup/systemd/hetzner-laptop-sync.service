@@ -1,0 +1,14 @@
+[Unit]
+Description=Encrypted Backup of Laptop to Hetzner Storage Box
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/sync_laptop_hetzner.sh --no-progress
+Nice=19
+IOSchedulingClass=idle
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+
+[Install]
+WantedBy=default.target

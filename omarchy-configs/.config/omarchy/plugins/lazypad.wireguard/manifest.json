@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "lazypad.wireguard",
+  "name": "WireGuard",
+  "version": "1.1.0",
+  "author": "lazypad",
+  "description": "WireGuard VPN toggle and status panel",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "WireGuard",
+    "description": "Toggle WireGuard VPN, inspect connection status, transfer stats, and switch configs.",
+    "category": "Network",
+    "allowMultiple": false,
+    "defaultSection": "center",
+    "defaults": {
+      "refreshIntervalSec": 5
+    },
+    "schema": [
+      {
+        "key": "refreshIntervalSec",
+        "type": "integer",
+        "label": "Status refresh interval (seconds)",
+        "min": 2,
+        "max": 60,
+        "step": 1,
+        "defaultValue": 5
+      }
+    ]
+  }
+}
